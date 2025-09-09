@@ -81,23 +81,26 @@ table {
     color: #ffffff;
     text-align: center;
 }
-.topmenu-public h1{
-
+.logo {
 font-size: 2.5rem;
 }
 
 .ul-top-menu-home li{
     display: inline-block;
     margin-right: 2em;
-    transform: translateY(.8em);
+    transform: translate(12em ,.8em);
     color: #f1eded;
-
+z-index: 2;
 }
 .drop-menu li{
     line-height: 2em;
+    height: auto;
+    padding:1em;
+
 }
 .drop-menu li a{
-    /*transform: translateX(2em);*/
+    transform: translateX(-11em);
+
 }
 .drop-menu li a:hover {
     background: #ef0606;
@@ -106,11 +109,18 @@ font-size: 2.5rem;
     border-radius: 4px;   /* برای زیبایی */
 }
 
-
+.search-topmenu-public{
+    border-radius: .5em;
+    outline:red;
+    width: 25em;
+    height: 2em;
+    float: right;
+    transform: translate(10em,.7em);
+}
 .auth-btn-public-topmenu{
     float: left;
     width:7em;
-    transform:translate(10em,.3em);
+    transform:translate(10em,.7em);
     height: 2em;
     border-radius: 1em;
     background: #cfbebe;
@@ -160,14 +170,17 @@ font-size: 2.5rem;
     display: flex;
     gap: 1rem;
     overflow-x: auto;
-    padding: 1rem;
+    padding: .5em;
     scroll-behavior: smooth;
+    height: 35em;
+    background: #e6caca;
+
 }
 
-.cards-container::-webkit-scrollbar-public {
+.cards-container-public::-webkit-scrollbar-public {
     height: 8px;
 }
-.cards-container::-webkit-scrollbar-thumb-public {
+.cards-container-public::-webkit-scrollbar-thumb-public {
     background: #aaa;
     border-radius: 4px;
 }
@@ -175,6 +188,21 @@ font-size: 2.5rem;
 .card-public {
     min-width: calc(20% - 1rem); /* 100% ÷ 5 کارت در هر ردیف */
     flex: 0 0 auto; /* جلوگیری از جمع شدن */
+    border-radius: 1em;
+    background: #f3efef;
+height:29em ;
+    padding-bottom: 1em;
+    transition: .5s all;
+    transform: translateY(2em);
+    border: 1px solid silver;
+}
+
+.card-public:hover{
+    transform: scale(1.1);
+}
+.card-public img{
+    border-top-right-radius: 1em;
+    border-top-left-radius: 1em;
 }
 
 .widget-public {
@@ -185,6 +213,43 @@ font-size: 2.5rem;
     box-shadow: 0 2px 6px rgba(0,0,0,0.1);
     transition: transform 0.2s ease;
     transform: translateY(3em);
+}
+.widget-public {
+    --r: 15px; /* شعاع گوشه کمتر */
+    --s: 20px; /* اندازه منحنی داخلی کمتر */
+    --x: 0px;  /* افست افقی */
+    --y: 0px;  /* افست عمودی */
+
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    transform: translateY(3em);
+    position: relative;
+    overflow: hidden;
+
+    /* mask برای ایجاد گوشه منحنی شبیه پازل در بالا سمت راست */
+    --_m:/calc(2*var(--r)) calc(2*var(--r)) radial-gradient(#000 70%,#0000 72%);
+    --_g:conic-gradient(from 270deg at calc(100% - var(--r)) var(--r),#0000 25%,#000 0); /* تغییر جهت به بالا */
+    --_d:(var(--s) + var(--r));
+    -webkit-mask:
+        calc(100% - var(--_d) - var(--x)) 0 var(--_m),
+        100% calc(var(--_d) + var(--y)) var(--_m),
+        radial-gradient(var(--s) at 100% 0,#0000 99%,#000 calc(100% + 1px))
+        calc(-1*var(--r) - var(--x)) calc(-1*var(--r) - var(--y)),
+        var(--_g) calc(-1*var(--_d) - var(--x)) 0,
+        var(--_g) 0 calc(-1*var(--_d) - var(--y));
+    -webkit-mask-repeat: no-repeat;
+    mask:
+        calc(100% - var(--_d) - var(--x)) 0 var(--_m),
+        100% calc(var(--_d) + var(--y)) var(--_m),
+        radial-gradient(var(--s) at 100% 0,#0000 99%,#000 calc(100% + 1px))
+        calc(-1*var(--r) - var(--x)) calc(-1*var(--r) - var(--y)),
+        var(--_g) calc(-1*var(--_d) - var(--x)) 0,
+        var(--_g) 0 calc(-1*var(--_d) - var(--y));
+    mask-repeat: no-repeat;
 }
 
 .widget:hover-public {

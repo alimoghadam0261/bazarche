@@ -1,11 +1,13 @@
 <div class="topmenu-public" >
     <div class="container-fluid">
         <div class="row">
-
+<div class="col-md-2 logo"> <h1>دیوارچه |</h1></div>
             <!-- منو -->
-            <div class="col-md-4">
+            <div class="col-md-4 ">
                 <div id="mainMenu">
+
                     <ul class="ul-top-menu-home">
+
                         <li class="nav-item">
                             <a class="nav-link active" href="#">خانه</a>
                         </li>
@@ -32,18 +34,22 @@
 
             <!-- ستون دوم -->
             <div class="col-md-4">
-                <h1>دیوارچه</h1>
+
+                <input type="text" placeholder="جستجو..." class="search-topmenu-public">
             </div>
 
             <!-- ستون سوم -->
-            <div class="col-md-4">
-                <a href="">
-                <div class="auth-btn-public-topmenu">
-                    <p>
-                    ورود | ثبت نام
-                    </p>
-                </div>
-                </a>
+            <div class="col-md-2">
+
+                   <a href="">
+                       <div class="auth-btn-public-topmenu">
+                           <p>
+                               ورود | ثبت نام
+                           </p>
+                       </div>
+                   </a>
+
+
             </div>
 
 

@@ -10,7 +10,7 @@
             <div class="cards-container-public">
                 <!-- کارت‌ها -->
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 1">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 1">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 1</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -18,7 +18,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 2">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 2">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 2</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -26,7 +26,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 3">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 3">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 3</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -34,7 +34,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 4">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 4">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 4</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -42,7 +42,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 5">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 5">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 5</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -50,7 +50,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 6">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 6">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 6</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -58,7 +58,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 7">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 7">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 7</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -66,7 +66,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 8">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 8">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 8</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -74,7 +74,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 9">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 9">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 9</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -82,7 +82,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 10">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 10">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 10</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -138,7 +138,8 @@
             <div class="cards-container-public">
                 <!-- کارت‌ها -->
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 1">
+                    <img src="https://picsum.photos/200/300
+" class="card-img-top" alt="محصول 1">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 1</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -146,7 +147,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 2">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 2">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 2</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -154,7 +155,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 3">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 3">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 3</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -162,7 +163,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 4">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 4">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 4</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -170,7 +171,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 5">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 5">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 5</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -178,7 +179,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 6">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 6">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 6</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -186,7 +187,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 7">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 7">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 7</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -194,7 +195,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 8">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 8">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 8</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -202,7 +203,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 9">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 9">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 9</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
@@ -210,7 +211,7 @@
                 </div>
 
                 <div class="card-public">
-                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="محصول 10">
+                    <img src="https://picsum.photos/200/300" class="card-img-top" alt="محصول 10">
                     <div class="card-body-public text-center">
                         <h6 class="card-title-public">محصول 10</h6>
                         <a href="#" class="btn btn-primary btn-sm">ادامه</a>
