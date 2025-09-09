@@ -1,0 +1,207 @@
+@import "bootstrap/dist/css/bootstrap.rtl.min.css";
+@import '@fortawesome/fontawesome-free/css/all.min.css';
+
+
+
+
+
+
+/*===========================reset css =============================*/
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+    display: block;
+}
+@font-face {
+    font-family: 'Kalameh';
+    src: url('/public/font/Shabnam.ttf') format('truetype');
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    line-height: 1.5;
+    font-family: 'Kalameh';
+
+}
+
+ol, ul {
+    list-style: none;
+}
+
+blockquote, q {
+    quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content: '';
+    content: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/*===========================reset css =============================*/
+/*===========================topmenucomponet =============================*/
+
+.topmenu-public{
+    background: #a31f1f;
+    height: 3.5em;
+    background: linear-gradient(0deg, rgba(163, 31, 31, 1) 0%, rgba(201, 75, 75, 1) 50%, rgba(214, 101, 101, 1) 100%);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    color: #ffffff;
+    text-align: center;
+}
+.topmenu-public h1{
+
+font-size: 2.5rem;
+}
+
+.ul-top-menu-home li{
+    display: inline-block;
+    margin-right: 2em;
+    transform: translateY(.8em);
+    color: #f1eded;
+
+}
+.drop-menu li{
+    line-height: 2em;
+}
+.drop-menu li a{
+    /*transform: translateX(2em);*/
+}
+.drop-menu li a:hover {
+    background: #ef0606;
+    color: #fff;
+    padding-right: 0.5em; /* افکت ملایم */
+    border-radius: 4px;   /* برای زیبایی */
+}
+
+
+.auth-btn-public-topmenu{
+    float: left;
+    width:7em;
+    transform:translate(10em,.3em);
+    height: 2em;
+    border-radius: 1em;
+    background: #cfbebe;
+    background: linear-gradient(180deg, rgba(207, 190, 190, 1) 0%, rgba(237, 225, 225, 1) 50%, rgba(252, 252, 252, 1) 100%);
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    transition: .3s all;
+
+}
+.auth-btn-public-topmenu p{
+    transform:translateY(.3em);
+    color:#1a202c;
+    padding: 0 0 .2em .2m;
+}
+.auth-btn-public-topmenu:hover{
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    background: #ffc9c9;
+    background: linear-gradient(180deg, rgba(255, 201, 201, 1) 0%, rgba(209, 186, 186, 1) 50%, rgba(201, 201, 201, 1) 100%);
+}
+/*===========================topmenucomponet =============================*/
+/*===========================home component =============================*/
+
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 1rem;           /* فاصله بین متن و خط */
+    margin: 1rem 0;
+}
+
+/* خطی که تا چپ کشیده می‌شود */
+.section-title::after{
+    content: "";
+    display: block;
+    height: 1px;         /* ضخامت خط */
+    background: #444;    /* رنگ خط */
+    flex: 1;             /* خط تا انتها کشیده می‌شود */
+    /* اگر خواستی فاصله از بالا/پایین بدی: */
+    transform: translateY(0.2em);
+}
+
+/* خودِ متن */
+.section-title .text {
+    white-space: nowrap;
+    font-weight: 700;
+}
+.cards-container-public {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: 1rem;
+    scroll-behavior: smooth;
+}
+
+.cards-container::-webkit-scrollbar-public {
+    height: 8px;
+}
+.cards-container::-webkit-scrollbar-thumb-public {
+    background: #aaa;
+    border-radius: 4px;
+}
+
+.card-public {
+    min-width: calc(20% - 1rem); /* 100% ÷ 5 کارت در هر ردیف */
+    flex: 0 0 auto; /* جلوگیری از جمع شدن */
+}
+
+.widget-public {
+    background: #f8f9fa;   /* رنگ پس‌زمینه ویجت */
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    transform: translateY(3em);
+}
+
+.widget:hover-public {
+    transform: translateY(-5px);
+}
+
+.widget img-public {
+    width: 60px;  /* سایز آیکون/عکس */
+    height: 60px;
+    margin-bottom: 0.5rem;
+}
+
+.widget-name-public {
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+
+
+/*===========================home component =============================*/
